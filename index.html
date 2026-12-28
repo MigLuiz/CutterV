@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    
+    <title>CutterV</title>
+</head>
+<body>
+    <header>
+        <h1>CutterV</h1>
+        <h3>Este site serve para você poder editar seus vídeos</h3>
+    </header>    
+
+    <section id="upload-section">
+        <h3>Carregue seu vídeo aqui:</h3>
+
+        <button id="btn-choose" type="button" class="btn big">Escolher vídeo</button>
+        <input
+            id="video-input"
+            type="file"
+            accept="video/mp4,video/webm,video/quicktime,video/*"
+            hidden
+        >
+
+    </section>
+
+    <hr>
+    
+    <section id="edit-section">
+        <h3>Visualização</h3>
+
+        <div>
+            <video id="video" width="90%" controls></video>
+        </div>
+    
+        <section id="tools">
+            
+            
+            <table style="border-collapse: collapse;">
+                <tr>
+                    <label id="video_name">...</label>
+                    
+                    <h6></h6>
+                    
+                    <td style="border: 2px solid #333; padding: 8px;"><button class="btn small">Ferramente 1 tipo 1</button></td>
+                    <td style="border: 2px solid #333; padding: 8px;"><button class="btn small">Ferramente 2 tipo 1</button></td>
+                </tr>
+            </table>
+        </section>
+
+        
+
+    </section>
+    
+
+
+
+
+</body>
+</html>
